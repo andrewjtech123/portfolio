@@ -8,6 +8,7 @@ author: Andrew Johnston
 categories: [article]
 highlight_home: true
 tagline: "Service. Flow. Craft."
+nanogallery2: true
 header:
   overlay_image: /assets/images/agile-kitchen-cover-clean.jpg
   teaser: /assets/images/agile-kitchen-cover-clean.jpg
@@ -36,7 +37,7 @@ The team identified several opportunities for improvement:
 This initiative was not a fundamental change in how the team works. It built on an existing Agile mindset and focused on implementing those practices more consistently.
 
 <figure class="article-visual">
-  <img src="{{ '/assets/images/kitchen-slides/kitchen-02.jpg' | relative_url }}" alt="Welcome to the kitchen slide from The Way of the Kitchen presentation">
+  <img src="{{ '/assets/images/kitchen-slides/kitchen-02-hires.png' | relative_url }}" alt="Welcome to the kitchen slide from The Way of the Kitchen presentation">
   <figcaption>Technical writing is service work.</figcaption>
 </figure>
 
@@ -50,7 +51,7 @@ I used **Scrumban**, a hybrid of Scrum and Kanban to meet the project requiremen
 Scrumban maintains flexibility, supports ongoing requests and maintenance, adds practical planning and accountability, and reduces the risk of introducing excessive process overhead.
 
 <figure class="article-visual">
-  <img src="{{ '/assets/images/kitchen-slides/kitchen-08.jpg' | relative_url }}" alt="Diagram comparing Scrum, Kanban, and Scrumban">
+  <img src="{{ '/assets/images/kitchen-slides/kitchen-08-hires.png' | relative_url }}" alt="Diagram comparing Scrum, Kanban, and Scrumban">
   <figcaption>Scrum provides the rhythm; Kanban provides the live rail.</figcaption>
 </figure>
 
@@ -62,11 +63,6 @@ Technical publications is service work. Like a kitchen, the team receives orders
 The rush is won before the rush. Mise en place means preparing the system so the team can respond quickly when work arrives.
 
 The process starts by capturing expected work, clarifying Jira issues, setting priorities, applying labels and filters, identifying dependencies, and preparing the board. The project backlog is the menu: the work that needs to be completed. The Product Owner maintains its priority and keeps it current.
-
-<figure class="article-visual">
-  <img src="{{ '/assets/images/kitchen-slides/kitchen-10.jpg' | relative_url }}" alt="Mise en place slide showing preparation steps for the kitchen">
-  <figcaption>Good service begins with preparation.</figcaption>
-</figure>
 
 ### Backlog Organization
 
@@ -101,8 +97,8 @@ I changed the way the team uses Jira as the primary system for tracking, managin
 Kanban boards visualize the documentation lifecycle with status columns, swimlanes, quick filters, work-in-progress limits, reporting dashboards, and estimates on Jira issues. Scrum boards remain available for reference but are not the primary tracking mechanism.
 
 <figure class="article-visual">
-  <img src="{{ '/assets/images/kitchen-slides/kitchen-11.jpg' | relative_url }}" alt="Kanban board slide showing work moving through documentation stages">
-  <figcaption>One shared board shows what is waiting, moving, backed up, and done.</figcaption>
+  <img src="{{ '/assets/images/kitchen-slides/2026-10-27_13-44-27.png' | relative_url }}" alt="Jira workflow configuration mapping issue statuses into Research, Drafting/Review, and Finished columns">
+  <figcaption>Detailed issue statuses map to three stages that make the documentation workflow easier to read.</figcaption>
 </figure>
 
 ### Team Responsibilities
@@ -115,12 +111,12 @@ They provide weekly updates and monitor flow for stalled or blocked work. As rel
 
 The team's existing documentation plans already tracked workflow stages, bottlenecks, effort, ownership, functional areas, maintenance and feature work, and documentation types.
 
-However, some of this information was maintained separately from Jira issues. The new system brings estimates, workflow status, workload views, and reporting into one kitchen, reducing manual updates and improving teamwork.
-
 <figure class="article-visual">
-  <img src="{{ '/assets/images/kitchen-slides/kitchen-05.jpg' | relative_url }}" alt="Slide showing the previous handwritten documentation order book">
-  <figcaption>The old system worked, but it required the team to maintain the kitchen view by hand.</figcaption>
+  <img src="{{ '/assets/images/kitchen-slides/2026-10-27_13-40-08-redacted.png' | relative_url }}" alt="Documentation work tracker showing features, affected documents, estimates, time used, remaining work, and status, with identifying fields blurred">
+  <figcaption>The earlier documentation plan tracked estimates and status in a separate work tracker.</figcaption>
 </figure>
+
+However, some of this information was maintained separately from Jira issues. The new system brings estimates, workflow status, workload views, and reporting into one kitchen, reducing manual updates and improving teamwork.
 
 ## Results
 
@@ -134,6 +130,16 @@ The approach provides several improvements:
 - Estimates remain directly on issues.
 - Real-time dashboards reduce administrative work.
 
+<figure class="article-visual">
+  <img src="{{ '/assets/images/kitchen-slides/2026-10-27_13-43-16.png' | relative_url }}" alt="Jira control chart showing elapsed time for completed issues over time">
+  <figcaption>A control chart displays elapsed time for completed issues and highlights variation.</figcaption>
+</figure>
+
+<figure class="article-visual">
+  <img src="{{ '/assets/images/kitchen-slides/2026-10-27_13-43-37.png' | relative_url }}" alt="Jira cumulative flow diagram showing work distributed across Research, Drafting/Review, and Finished">
+  <figcaption>A cumulative flow diagram shows how work is distributed across the three workflow stages.</figcaption>
+</figure>
+
 ### Work-in-Progress Limits
 
 WIP limits prevent the kitchen from accepting more orders than it can complete. When a bottleneck occurs, the team works together to move blocked work forward before starting new work.
@@ -146,16 +152,6 @@ Jira dashboards and weekly updates provide visibility into project health. Manag
 
 The new process will be introduced during the SDP 8.0.4 and SDP 8.0.5 project cycles and refined as the team gains experience with the workflow.
 
-<figure class="article-visual">
-  <img src="{{ '/assets/images/kitchen-slides/kitchen-06.jpg' | relative_url }}" alt="Slide explaining what Scrum gives technical publications teams">
-  <figcaption>Scrum creates a repeatable rhythm for planning and reflection.</figcaption>
-</figure>
-
-<figure class="article-visual">
-  <img src="{{ '/assets/images/kitchen-slides/kitchen-07.jpg' | relative_url }}" alt="Slide explaining what Kanban gives technical publications teams">
-  <figcaption>Kanban exposes flow, limits, and bottlenecks across the kitchen.</figcaption>
-</figure>
-
 ## Next Steps
 
 - Continue refining the backlog: the menu should remain clear and prioritized.
@@ -163,6 +159,28 @@ The new process will be introduced during the SDP 8.0.4 and SDP 8.0.5 project cy
 - Improve WIP limits and pull-based coordination so stations do not become overwhelmed.
 - Extend the shared operating model to additional product areas and release milestones.
 - Retain ceremonies only while they improve service.
+
+## Project Images
+
+These screenshots show how Jira settings and reports support the team's workflow. Names and identifying Jira or product details have been blurred in selected images. Select a thumbnail to view it in the gallery.
+
+<div id="kitchen-nanogallery" class="project-nanogallery" aria-label="The Way of the Kitchen project images">
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-40-08-redacted.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-40-08-redacted.png' | relative_url }}" data-ngdesc="The shared work tracker links documentation features to Jira tasks, affected documents, effort estimates, and status. Personal names and ticket keys are blurred.">Documentation work tracker</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-40-33-redacted.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-40-33-redacted.png' | relative_url }}" data-ngdesc="Doc tasks move through Research, Drafting, Review, Finished, or Descope; release identifiers are blurred.">Documentation task states</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-41-39-redacted.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-41-39-redacted.png' | relative_url }}" data-ngdesc="Quick filters provide focused views across the documentation backlog. Board and product labels are blurred.">Board quick filters</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-41-58-redacted.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-41-58-redacted.png' | relative_url }}" data-ngdesc="Kanban columns and swimlanes make active work and completed tasks visible; card details are blurred.">Kanban work board</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-42-29-redacted.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-42-29-redacted.png' | relative_url }}" data-ngdesc="A task card brings work and status together in a compact view. Identifying details are blurred.">Jira task card</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-42-41-redacted.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-42-41-redacted.png' | relative_url }}" data-ngdesc="Swimlanes group work across Research, Drafting/Review, and Finished; issue details are blurred.">Swimlanes and workflow states</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-43-16.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-43-16.png' | relative_url }}" data-ngdesc="Cycle-time trends help the team spot outliers and understand how delivery changes over time.">Control chart</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-43-37.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-43-37.png' | relative_url }}" data-ngdesc="Work-in-progress distribution over time helps reveal where work is accumulating.">Cumulative flow diagram</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-44-11-redacted.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-44-11-redacted.png' | relative_url }}" data-ngdesc="A shared board filter determines which issues appear on the board; names and query identifiers are blurred.">Board filter configuration</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-44-27.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-44-27.png' | relative_url }}" data-ngdesc="Mapping Jira statuses into workflow columns helps keep board flow understandable.">Workflow status mapping</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-44-42.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-44-42.png' | relative_url }}" data-ngdesc="Simple JQL-based filters create targeted views for defects, features, and expedited tasks.">Quick filter rules</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-44-52-redacted.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-44-52-redacted.png' | relative_url }}" data-ngdesc="Quick filters can focus the board on product and functional areas; product names and label identifiers are blurred.">Quick filters by work area</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-44-59.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-44-59.png' | relative_url }}" data-ngdesc="Color coding distinguishes different issue types at a glance.">Card colors</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_13-45-08.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_13-45-08.png' | relative_url }}" data-ngdesc="Selected fields, such as assignee and original estimate, add useful context directly to each Jira card.">Card layout</a>
+  <a href="{{ '/assets/images/kitchen-slides/2026-10-27_14-01-08-redacted.png' | relative_url }}" data-ngthumb="{{ '/assets/images/kitchen-slides/2026-10-27_14-01-08-redacted.png' | relative_url }}" data-ngdesc="Additional quick filters let teammates narrow the board to the work that is relevant to them. Product identifiers are blurred.">Focused board views</a>
+</div>
 
 ## Resources
 

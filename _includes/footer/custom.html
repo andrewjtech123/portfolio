@@ -1,4 +1,7 @@
 <script src="{{ '/assets/js/anime.js' | relative_url }}"></script>
+{% if page.layout == "posts" %}
+<script src="{{ '/assets/js/article-lightbox.js' | relative_url }}" defer></script>
+{% endif %}
 {% if page.nanogallery2 %}
 <script>
   window.addEventListener("load", function () {
@@ -10,22 +13,24 @@
         return;
       }
 
-      window.jQuery("#wiki-nanogallery").nanogallery2({
-        galleryTheme: "light",
-        thumbnailWidth: 280,
-        thumbnailHeight: 220,
-        thumbnailGutterWidth: 8,
-        thumbnailGutterHeight: 8,
-        thumbnailCrop: false,
-        thumbnailLabel: {
-          display: true,
-          displayDescription: true,
-          descriptionMultiLine: true,
-          titleMultiLine: true,
-          position: "overImage",
-          valign: "bottom",
-          hideIcons: true
-        }
+      window.jQuery(".project-nanogallery").each(function () {
+        window.jQuery(this).nanogallery2({
+          galleryTheme: "light",
+          thumbnailWidth: 280,
+          thumbnailHeight: 220,
+          thumbnailGutterWidth: 8,
+          thumbnailGutterHeight: 8,
+          thumbnailCrop: false,
+          thumbnailLabel: {
+            display: true,
+            displayDescription: true,
+            descriptionMultiLine: true,
+            titleMultiLine: true,
+            position: "overImage",
+            valign: "bottom",
+            hideIcons: true
+          }
+        });
       });
     };
     galleryScript.onerror = function () {

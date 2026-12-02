@@ -144,7 +144,7 @@ The next stage is to turn the redesigned structure and governance principles int
 
 The project artifacts below show examples of the content audit, user research, and governance discussions that informed the wiki revamp. Each thumbnail includes an explanatory caption; select an image to view it in the gallery.
 
-<div id="wiki-nanogallery" aria-label="Internal wiki project images">
+<div id="wiki-nanogallery" class="project-nanogallery" aria-label="Internal wiki project images">
   <a href="{{ '/assets/images/internal wiki/image1.jpeg' | relative_url }}" data-ngthumb="{{ '/assets/images/internal wiki/image1.jpeg' | relative_url }}" data-ngdesc="Quantitative, qualitative, and strategic audits help determine what to keep, revise, or archive.">Content audit types</a>
   <a href="{{ '/assets/images/internal wiki/image2.jpeg' | relative_url }}" data-ngthumb="{{ '/assets/images/internal wiki/image2.jpeg' | relative_url }}" data-ngdesc="Rating factors include usability, knowledge level, findability, actionability, audience, accuracy, business value, message, and brand voice.">Qualitative audit criteria</a>
   <a href="{{ '/assets/images/internal wiki/image3.png' | relative_url }}" data-ngthumb="{{ '/assets/images/internal wiki/image3.png' | relative_url }}" data-ngdesc="Respondents asked for clearer hierarchy, smaller topic pages, and a place to share reusable tips.">Wiki feedback survey</a>
