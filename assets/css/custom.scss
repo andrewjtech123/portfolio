@@ -3,6 +3,10 @@
 --- 
 @import "nav";
 
+.page__hero--overlay[style*="music-site-header.jpg"] {
+  background-position: center 10%;
+}
+
 :root {
   --portfolio-navy: #0a1628;
   --portfolio-navy-light: #1a3a5c;
