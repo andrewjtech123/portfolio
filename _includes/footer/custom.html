@@ -1,1 +1,37 @@
 <script src="{{ '/assets/js/anime.js' | relative_url }}"></script>
+{% if page.nanogallery2 %}
+<script>
+  window.addEventListener("load", function () {
+    var galleryScript = document.createElement("script");
+    galleryScript.src = "https://cdn.jsdelivr.net/npm/nanogallery2@3.0.5/dist/jquery.nanogallery2.min.js";
+    galleryScript.onload = function () {
+      if (!window.jQuery || !window.jQuery.fn.nanogallery2) {
+        console.error("nanogallery2 loaded without its required jQuery plugin.");
+        return;
+      }
+
+      window.jQuery("#wiki-nanogallery").nanogallery2({
+        galleryTheme: "light",
+        thumbnailWidth: 280,
+        thumbnailHeight: 220,
+        thumbnailGutterWidth: 8,
+        thumbnailGutterHeight: 8,
+        thumbnailCrop: false,
+        thumbnailLabel: {
+          display: true,
+          displayDescription: true,
+          descriptionMultiLine: true,
+          titleMultiLine: true,
+          position: "overImage",
+          valign: "bottom",
+          hideIcons: true
+        }
+      });
+    };
+    galleryScript.onerror = function () {
+      console.error("Unable to load nanogallery2.");
+    };
+    document.head.appendChild(galleryScript);
+  });
+</script>
+{% endif %}

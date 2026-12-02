@@ -3,6 +3,16 @@
 }
 
 .page__hero--overlay .wrapper {
-    background-color: #0000007a;
-    padding: 1em;
+    max-width: 52rem;
+    background-color: rgba(10, 22, 40, 0.82);
+    border-radius: 0.35rem;
+    padding: 1.25em 1.5em;
+    box-shadow: 0 0.25rem 1.25rem rgba(0, 0, 0, 0.22);
+}
+
+.page__hero--overlay .page__title,
+.page__hero--overlay .page__lead,
+.page__hero--overlay .page__meta {
+    color: #fff;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.72);
 }
